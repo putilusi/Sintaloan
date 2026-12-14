@@ -778,7 +778,7 @@ function showBorrowerForm() {
 
             // SEND DATA TO C++ BACKEND
             const response = await fetch(
-                "http://127.0.0.1:18080/borrowers",
+                "https://sintalend-backend.onrender.com/borrowers",
                 {
                     method: "POST",
 
@@ -882,7 +882,7 @@ async function showBorrowerRecords() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/borrowers"
+            "https://sintalend-backend.onrender.com/borrowers"
         );
 
         if (!response.ok) {
@@ -1035,7 +1035,7 @@ async function showViewBorrower() {
         try {
 
             const response = await fetch(
-                `http://127.0.0.1:18080/borrowers/${encodeURIComponent(borrowerID)}`
+                `https://sintalend-backend.onrender.com/borrowers/${encodeURIComponent(borrowerID)}`
             );
 
             if (!response.ok) {
@@ -1161,8 +1161,7 @@ function showUpdateBorrower() {
         try {
 
             const response = await fetch(
-                `http://127.0.0.1:18080/borrowers/${encodeURIComponent(borrowerID)}`
-            );
+`https://sintalend-backend.onrender.com/borrowers/${encodeURIComponent(borrowerID)}`            );
 
             if (!response.ok) {
                 throw new Error("Borrower not found.");
@@ -1251,7 +1250,7 @@ function showUpdateBorrower() {
                     try {
 
                         const updateResponse = await fetch(
-                            "http://127.0.0.1:18080/borrowers/update",
+                            "https://sintalend-backend.onrender.com/borrowers/update",
                             {
                                 method: "POST",
                                 headers: {
@@ -1378,7 +1377,7 @@ async function showSearchBorrower() {
         try {
 
             const response = await fetch(
-                "http://127.0.0.1:18080/borrowers"
+                "https://sintalend-backend.onrender.com/borrowers"
             );
 
             if (!response.ok) {
@@ -1565,7 +1564,7 @@ async function testBackendConnection() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/status"
+            "https://sintalend-backend.onrender.com/status"
         );
 
         if (!response.ok) {
@@ -1593,7 +1592,7 @@ async function testBackendConnection() {
 }
 
 // Test connection to SintaLend C++ Backend
-fetch("http://127.0.0.1:18080/status")
+fetch("https://sintalend-backend.onrender.com/status")
     .then(response => response.text())
     .then(data => {
         console.log("Backend Connection:", data);
@@ -1734,7 +1733,7 @@ function showRegisterLoan() {
                     try {
 
                         const response = await fetch(
-                            "http://127.0.0.1:18080/loans",
+                            "https://sintalend-backend.onrender.com/loans",
                             {
                                 method: "POST",
                                 headers: {
@@ -1802,7 +1801,7 @@ async function showAllLoans()
 
     try
     {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok)
             throw new Error("Unable to retrieve loan records.");
@@ -1920,7 +1919,7 @@ async function findLoan()
 
     try
     {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok)
             throw new Error("Unable to retrieve loan records.");
@@ -2061,7 +2060,7 @@ async function generateLoanSummary()
 
     try
     {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok)
             throw new Error("Unable to retrieve loan records.");
@@ -2237,7 +2236,7 @@ async function submitPayment()
 
     try
     {
-        const response = await fetch("http://127.0.0.1:18080/payments", {
+        const response = await fetch("https://sintalend-backend.onrender.com/payments", {
             method: "POST",
             headers: {
                 "Content-Type": "text/plain"
@@ -2301,7 +2300,7 @@ async function showPaymentHistory() {
     `;
 
     try {
-        const response = await fetch("http://127.0.0.1:18080/payments");
+        const response = await fetch("https://sintalend-backend.onrender.com/payments");
 
         if (!response.ok) {
             throw new Error("Unable to retrieve payment records.");
@@ -2400,7 +2399,7 @@ async function findLoanBalance() {
     result.innerHTML = "<p>Checking loan balance...</p>";
 
     try {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok) {
             throw new Error("Unable to retrieve loan records.");
@@ -2455,7 +2454,7 @@ async function showWeeklyPaymentMonitoring() {
     `;
 
     try {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok) {
             throw new Error("Unable to retrieve loan records.");
@@ -2534,7 +2533,7 @@ async function showOverduePayments() {
     `;
 
     try {
-        const response = await fetch("http://127.0.0.1:18080/loans");
+        const response = await fetch("https://sintalend-backend.onrender.com/loans");
 
         if (!response.ok) {
             throw new Error("Unable to retrieve loan records.");
@@ -2661,8 +2660,8 @@ async function showBorrowerClassification() {
 
     try {
         const [borrowerResponse, loanResponse] = await Promise.all([
-            fetch("http://127.0.0.1:18080/borrowers"),
-            fetch("http://127.0.0.1:18080/loans")
+            fetch("https://sintalend-backend.onrender.com/borrowers"),
+            fetch("https://sintalend-backend.onrender.com/loans")
         ]);
 
         if (!borrowerResponse.ok || !loanResponse.ok) {
@@ -2760,8 +2759,8 @@ async function showDelinquencyRecords() {
 
     try {
         const [borrowerResponse, loanResponse] = await Promise.all([
-            fetch("http://127.0.0.1:18080/borrowers"),
-            fetch("http://127.0.0.1:18080/loans")
+            fetch("https://sintalend-backend.onrender.com/borrowers"),
+            fetch("https://sintalend-backend.onrender.com/loans")
         ]);
 
         if (!borrowerResponse.ok || !loanResponse.ok) {
@@ -2903,7 +2902,7 @@ async function showFileStatus() {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:18080/files/status"
+            "https://sintalend-backend.onrender.com/files/status"
         );
 
         if (!response.ok) {
@@ -2977,7 +2976,7 @@ async function createRecordsBackup() {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:18080/files/backup",
+            "https://sintalend-backend.onrender.com/files/backup",
             {
                 method: "POST",
                 headers: {
@@ -3088,7 +3087,7 @@ async function loadBorrowerRecordForUpdate() {
 
     try {
         const response = await fetch(
-            `http://127.0.0.1:18080/borrowers/${encodeURIComponent(borrowerID)}`
+            `https://sintalend-backend.onrender.com/borrowers/${encodeURIComponent(borrowerID)}`
         );
 
         if (!response.ok) {
@@ -3165,7 +3164,7 @@ async function saveUpdatedBorrower(event) {
             });
 
             const response = await fetch(
-                "http://127.0.0.1:18080/borrowers/update",
+                "https://sintalend-backend.onrender.com/borrowers/update",
                 {
                     method: "POST",
                     headers: {
@@ -3249,7 +3248,7 @@ async function loadLoanRecordForUpdate() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/loans"
+            "https://sintalend-backend.onrender.com/loans"
         );
 
         if (!response.ok) {
@@ -3343,7 +3342,7 @@ async function saveUpdatedLoan(event) {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/loans/update",
+            "https://sintalend-backend.onrender.com/loans/update",
             {
                 method: "POST",
                 headers: {
@@ -3429,7 +3428,7 @@ async function loadPaymentRecordForUpdate() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/payments"
+            "https://sintalend-backend.onrender.com/payments"
         );
 
         if (!response.ok) {
@@ -3504,7 +3503,7 @@ async function saveUpdatedPayment(paymentID) {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/payments/update",
+            "https://sintalend-backend.onrender.com/payments/update",
             {
                 method: "POST",
                 headers: {
@@ -3576,7 +3575,7 @@ async function checkAndHandleMissingFiles() {
     try {
 
         const response = await fetch(
-            "http://127.0.0.1:18080/files/handle-missing",
+            "https://sintalend-backend.onrender.com/files/handle-missing",
             {
                 method: "POST",
                 headers: {
@@ -3669,7 +3668,7 @@ async function checkBorrowerEligibility(event) {
     try {
 
         const response = await fetch(
-            `http://127.0.0.1:18080/eligibility?income=${encodeURIComponent(income)}`
+            `https://sintalend-backend.onrender.com/eligibility?income=${encodeURIComponent(income)}`
         );
 
         const message = await response.text();
@@ -3747,8 +3746,8 @@ async function loadBorrowerLoanHistory() {
     try {
 
         const [loanResponse, paymentResponse] = await Promise.all([
-            fetch("http://127.0.0.1:18080/loans"),
-            fetch("http://127.0.0.1:18080/payments")
+            fetch("https://sintalend-backend.onrender.com/loans"),
+            fetch("https://sintalend-backend.onrender.com/payments")
         ]);
 
         if (!loanResponse.ok || !paymentResponse.ok) {
