@@ -643,6 +643,35 @@ CROW_ROUTE(app, "/payments/update")
     return response;
 });
 
+// TEMPORARY CSV RESET ROUTE
+CROW_ROUTE(app, "/admin/reset-csv")
+.methods(crow::HTTPMethod::POST)
+([](const crow::request& req)
+{
+    const char* key = std::getenv("SINTALEND_RESET_KEY");
+
+    if (key == nullptr || req.get_header_value("X-Reset-Key") != key)
+        return crow::response(403, "Unauthorized");
+
+    std::vector<std::pair<std::string, std::string>> files = {
+        {"borrowers.csv", "Borrower ID,Full Name,Contact,Address,Weekly Income,Eligibility\n"},
+        {"loans.csv", "LoanID,BorrowerID,LoanAmount,InterestRate,RepaymentPeriod,LoanDate,Interest,TotalPayable,WeeklyPayment,Balance,Status\n"},
+        {"payments.csv", "PaymentID,LoanID,PaymentDate,Amount\n"}
+    };
+
+    for (const auto& item : files)
+    {
+        std::ofstream file(item.first, std::ios::trunc);
+
+        if (!file.is_open())
+            return crow::response(500, "Failed to reset " + item.first);
+
+        file << item.second;
+    }
+
+    return crow::response(200, "All CSV records cleared successfully!");
+});
+
     // START SERVER
 const char* portValue = std::getenv("PORT");
 
