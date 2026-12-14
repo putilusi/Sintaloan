@@ -7,6 +7,7 @@
 #include <sstream>
 #include <vector>
 #include <filesystem>
+#include <cstdlib>
 
 #include "../cpp/borrower.h"
 #include "../cpp/loan.h"
@@ -643,10 +644,14 @@ CROW_ROUTE(app, "/payments/update")
 });
 
     // START SERVER
-    app.bindaddr("127.0.0.1")
-       .port(18080)
-       .multithreaded()
-       .run();
+const char* portValue = std::getenv("PORT");
+
+int port = portValue ? std::stoi(portValue) : 18080;
+
+app.bindaddr("0.0.0.0")
+   .port(port)
+   .multithreaded()
+   .run();
 
     return 0;
 }

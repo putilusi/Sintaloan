@@ -10,3 +10,4 @@ backend/libraries/asio/asio_OLD/
 !.env.example
 *.key
 *.pem
+build/
