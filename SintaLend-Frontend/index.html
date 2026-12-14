@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>(Company Name) | Lending Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LANDING PAGE -->
+    <div id="landingPage">
+
+        <!-- NAVIGATION -->
+        <header class="navbar">
+            <a href="#home" class="brand">
+                <img src="images/Logo.png" alt="(Company Name) Logo">
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#how-it-works">How It Works</a>
+            </nav>
+
+            <button class="nav-button" onclick="startSystem()">
+                Get Started
+            </button>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tagline">SMARTER LENDING, SIMPLER MANAGEMENT</span>
+
+                <h1>
+                    Manage Loans.<br>
+                    Build <span>Trust.</span><br>
+                    Grow Together.
+                </h1>
+
+                <p>
+                    Welcome to (Company Name), a lending management system
+                    designed to make borrower registration, loan
+                    monitoring, and payment tracking easier and more
+                    organized.
+                </p>
+
+                <button class="primary-button" onclick="startSystem()">
+                    Get Started <span>→</span>
+                </button>
+
+                <p class="small-note">
+                    A simpler way to manage lending operations.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero.png" alt="(Company Name) Illustration">
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <span class="tagline">GET TO KNOW US</span>
+                <h2>About <span>Company name</span></h2>
+                <p>
+                    (Company Name) is a Money Lending Management System
+                    developed to organize and simplify lending
+                    transactions. It helps manage borrower information,
+                    loan records, and payment activities in one system.
+                </p>
+            </div>
+
+            <div class="about-cards">
+                <div class="info-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Our Purpose</h3>
+                    <p>
+                        To provide an organized way of handling
+                        lending operations and borrower records.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">💡</div>
+                    <h3>Our Goal</h3>
+                    <p>
+                        To make loan processing, payment tracking,
+                        and record management easier.
+                    </p>
+                </div>
+
+                <div class="info-card">
+                    <div class="card-icon">🤝</div>
+                    <h3>Our Commitment</h3>
+                    <p>
+                        To support accurate calculations and
+                        efficient management of lending activities.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <span class="tagline">WHAT WE OFFER</span>
+                <h2>Our <span>Services</span></h2>
+                <p>
+                    Explore the features that help make lending
+                    management more convenient.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <span>👤</span>
+                    <h3>Borrower Management</h3>
+                    <p>Register, search, and manage borrower information.</p>
+                </div>
+
+                <div class="service-card">
+                    <span>💰</span>
+                    <h3>Loan Management</h3>
+                    <p>Register loans and monitor loan records.</p>
+                </div>
+
+                <div class="service-card">
+                    <span>💳</span>
+                    <h3>Payment Center</h3>
+                    <p>Record payments and monitor outstanding balances.</p>
+                </div>
+
+                <div class="service-card">
+                    <span>📊</span>
+                    <h3>Monitoring & Reports</h3>
+                    <p>Monitor weekly payments and overdue accounts.</p>
+                </div>
+
+                <div class="service-card">
+                    <span>📁</span>
+                    <h3>File Management</h3>
+                    <p>Manage and organize system records and CSV files.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="section how-section" id="how-it-works">
+            <div class="section-heading">
+                <span class="tagline">SIMPLE AND ORGANIZED</span>
+                <h2>How It <span>Works</span></h2>
+                <p>
+                    (Company Name) organizes lending operations into
+                    different modules for easier management.
+                </p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Register</h3>
+                    <p>Record and manage borrower information.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Manage Loans</h3>
+                    <p>Process loan records and calculate interest.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Track Payments</h3>
+                    <p>Monitor payments and remaining balances.</p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Generate Reports</h3>
+                    <p>Review records and monitor lending activities.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="cta-section">
+            <h2>Ready to simplify your lending operations?</h2>
+            <p>Start managing your records with (Company Name).</p>
+            <button class="primary-button" onclick="startSystem()">
+                Open Dashboard →
+            </button>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="footer-brand">
+                <img src="images/logo.png" alt="(Company Name) Logo">
+                <span>(Company Name)</span>
+            </div>
+            <p>Money Lending Management System</p>
+            <p class="copyright">
+                © 2026 (Company Name). All Rights Reserved.
+            </p>
+        </footer>
+
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <main id="dashboardPage" class="hidden">
+
+        <header class="dashboard-header">
+            <div class="dashboard-brand">
+                <img src="images/logo.png" alt="(Company Name) Logo">
+                <div>
+                    <h2>(Company Name)</h2>
+                    <p>Money Lending Management System</p>
+                </div>
+            </div>
+
+            <button class="home-button" onclick="goHome()">
+                ← Home
+            </button>
+        </header>
+
+        <section class="dashboard-container">
+
+            <div id="mainMenu">
+
+                <div class="dashboard-welcome">
+                    <span class="tagline">SYSTEM CONTROL CENTER</span>
+                    <h1>LENDING OPERATIONS DASHBOARD</h1>
+                    <p>
+                        Select a module below to manage your
+                        lending operations.
+                    </p>
+                </div>
+
+                <div class="dashboard-grid">
+
+                    <button class="module-card" onclick="openModule('borrower')">
+                        <span class="module-icon">👤</span>
+                        <h3>Borrower Management</h3>
+                        <p>Manage borrower profiles and eligibility.</p>
+                        <span class="module-link">Open Module →</span>
+                    </button>
+
+                    <button class="module-card" onclick="openModule('loan')">
+                        <span class="module-icon">💰</span>
+                        <h3>Loan Management</h3>
+                        <p>Register and monitor loan transactions.</p>
+                        <span class="module-link">Open Module →</span>
+                    </button>
+
+                    <button class="module-card" onclick="openModule('payment')">
+                        <span class="module-icon">💳</span>
+                        <h3>Payment Center</h3>
+                        <p>Record payments and check loan balances.</p>
+                        <span class="module-link">Open Module →</span>
+                    </button>
+
+                    <button class="module-card" onclick="openModule('monitoring')">
+                        <span class="module-icon">📊</span>
+                        <h3>Monitoring & Reports</h3>
+                        <p>Monitor weekly payments and reports.</p>
+                        <span class="module-link">Open Module →</span>
+                    </button>
+
+                    <button class="module-card" onclick="openModule('files')">
+                        <span class="module-icon">📁</span>
+                        <h3>File Management</h3>
+                        <p>Manage CSV files and system records.</p>
+                        <span class="module-link">Open Module →</span>
+                    </button>
+
+                    <button class="module-card exit-card" onclick="exitSystem()">
+                        <span class="module-icon">🚪</span>
+                        <h3>Exit System</h3>
+                        <p>Close the (Company Name) dashboard.</p>
+                        <span class="module-link">Exit →</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- MODULE SUBMENU -->
+            <div id="moduleMenu" class="module-menu hidden">
+
+                <button class="back-button" onclick="backToMenu()">
+                    ← Back to Main Menu
+                </button>
+
+                <div class="submenu-heading">
+                    <span id="submenuIcon">📋</span>
+                    <h2 id="submenuTitle">Module Name</h2>
+                    <p id="submenuDescription">Select an operation below.</p>
+                </div>
+
+                <div id="submenuOptions" class="submenu-options"></div>
+
+            </div>
+
+        </section>
+
+        <footer class="dashboard-footer">
+            <p>© 2026 (Company Name) | Lending Operations Dashboard</p>
+        </footer>
+
+    </main>
+
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,2011 @@
+/* =====================================
+   GENERAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --primary: #174D35;
+    --secondary: #287A4B;
+    --accent: #E5B83F;
+    --light: #F5F8F3;
+    --dark: #183629;
+    --muted: #66756A;
+}
+
+body {
+    background: var(--light);
+    color: var(--dark);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
+
+.navbar {
+    height: 82px;
+    width: 100%;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #FFFFFF;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.brand,
+.footer-brand,
+.dashboard-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.brand img,
+.footer-brand img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.brand span,
+.footer-brand span {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.navbar nav {
+    display: flex;
+    gap: 32px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: var(--secondary);
+}
+
+.nav-button,
+.primary-button {
+    background: var(--primary);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+    background: var(--secondary);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 650px;
+    padding: 90px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: linear-gradient(120deg, #F5F8F3, #EAF3EC);
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tagline {
+    display: inline-block;
+    color: #B68A22;
+    font-weight: 800;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span,
+.section-heading h2 span {
+    color: var(--secondary);
+}
+
+.hero-content > p {
+    max-width: 520px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-content .primary-button {
+    font-size: 16px;
+    padding: 16px 30px;
+}
+
+.primary-button span {
+    margin-left: 10px;
+}
+
+.hero-content .small-note {
+    font-size: 12px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 530px;
+    max-height: 480px;
+    object-fit: contain;
+}
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+.section {
+    padding: 100px 9%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* =====================================
+   ABOUT
+===================================== */
+
+.about-section {
+    background: white;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    padding: 35px 28px;
+    border-radius: 15px;
+    background: var(--light);
+    border: 1px solid #DCE9DE;
+    transition: 0.3s;
+}
+
+.info-card:hover,
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(23,77,53,0.10);
+}
+
+.card-icon {
+    font-size: 35px;
+    color: #D6A52C;
+    margin-bottom: 20px;
+}
+
+.info-card h3,
+.service-card h3 {
+    margin-bottom: 13px;
+    color: var(--primary);
+}
+
+.info-card p,
+.service-card p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* =====================================
+   SERVICES
+===================================== */
+
+.services-section {
+    background: #F5F8F3;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid #DCE9DE;
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.service-card > span {
+    display: inline-block;
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+/* =====================================
+   HOW IT WORKS
+===================================== */
+
+.how-section {
+    background: white;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.step {
+    text-align: center;
+    padding: 20px;
+}
+
+.step-number {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: #F8EECF;
+    color: #A67B16;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    margin-bottom: 12px;
+    color: var(--primary);
+}
+
+.step p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* =====================================
+   CALL TO ACTION
+===================================== */
+
+.cta-section {
+    padding: 75px 9%;
+    text-align: center;
+    background: linear-gradient(120deg, #174D35, #287A4B);
+    color: white;
+}
+
+.cta-section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta-section p {
+    margin-bottom: 25px;
+    opacity: 0.9;
+}
+
+.cta-section .primary-button {
+    background: #E5B83F;
+    color: #183629;
+}
+
+.cta-section .primary-button:hover {
+    background: #F2CF69;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 35px 9%;
+    text-align: center;
+    background: #183629;
+    color: white;
+}
+
+.footer-brand {
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.footer-brand span {
+    color: white;
+}
+
+footer p {
+    color: #D3E1D5;
+    margin: 8px;
+}
+
+.copyright {
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+/* =====================================
+   DASHBOARD
+===================================== */
+
+#dashboardPage {
+    min-height: 100vh;
+    background: #F5F8F3;
+    animation: fadeIn 0.6s ease;
+}
+
+.dashboard-header {
+    background: #FFFFFF;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.dashboard-brand img {
+    width: 125px;
+    height: 125px;
+    object-fit: contain;
+}
+
+.dashboard-brand h2 {
+    color: var(--primary);
+}
+
+.dashboard-brand p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 3px;
+}
+
+.home-button,
+.back-button {
+    padding: 12px 22px;
+    border-radius: 8px;
+    color: white;
+    background: var(--primary);
+}
+
+.home-button:hover,
+.back-button:hover {
+    background: var(--secondary);
+}
+
+.dashboard-container {
+    max-width: 1250px;
+    padding: 65px 35px;
+    margin: auto;
+}
+
+.dashboard-welcome {
+    margin-bottom: 45px;
+}
+
+.dashboard-welcome h1 {
+    font-size: 32px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.dashboard-welcome p {
+    color: var(--muted);
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.module-card {
+    background: white;
+    padding: 35px 28px;
+    text-align: left;
+    border-radius: 15px;
+    border: 1px solid #DCE9DE;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.module-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+    box-shadow: 0 12px 25px rgba(23,77,53,0.10);
+}
+
+.module-icon {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.module-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.module-card p {
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.module-link {
+    color: var(--secondary);
+    font-weight: 700;
+}
+
+.exit-card {
+    background: #FFF5D9;
+    border-color: #EAD89E;
+}
+
+
+
+
+/* =====================================
+   SINTALEND - CONSISTENT MODULE CARDS
+===================================== */
+
+/* DEFAULT: FUNCTION CONTENT LAYOUT */
+
+.submenu-options {
+    display: block;
+    max-width: 1050px;
+    width: 100%;
+    margin: 0 auto 40px;
+    padding: 0 15px;
+}
+
+/* GRID ONLY WHEN MENU BUTTONS ARE DISPLAYED */
+
+.submenu-options:has(> .submenu-option) {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* OPERATION CARDS */
+
+.submenu-option {
+    min-height: 205px;
+    padding: 25px 23px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 15px;
+
+    background: #FFFFFF;
+    color: var(--primary);
+    border: 1px solid #DCE9DE;
+    border-radius: 14px;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    box-shadow: 0 4px 15px rgba(23,77,53,0.05);
+    transition: all 0.3s ease;
+}
+
+/* HIDE NUMBERS */
+
+.option-number {
+    display: none;
+}
+
+/* HOVER */
+
+.submenu-option:hover {
+    background: #F8FBF7;
+    border-color: var(--secondary);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23,77,53,0.10);
+}
+
+/* OPEN OPERATION */
+
+.submenu-option::after {
+    content: "Open Operation →";
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: auto;
+}
+
+/* RETURN CARD */
+
+.submenu-options:has(> .submenu-option)
+.submenu-option:last-child {
+    background: #FFF5D9;
+    border-color: #EAD89E;
+    color: var(--primary);
+}
+
+.submenu-options:has(> .submenu-option)
+.submenu-option:last-child::after {
+    content: "Back to Main Menu →";
+    color: #A67B16;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .submenu-options:has(> .submenu-option) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .submenu-options:has(> .submenu-option) {
+        grid-template-columns: 1fr;
+    }
+
+    .submenu-option {
+        min-height: 170px;
+    }
+}
+
+
+/* =====================================
+   NOTIFICATION
+===================================== */
+
+.notification {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: var(--primary);
+    color: white;
+    padding: 16px 25px;
+    border-radius: 9px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 2000;
+}
+
+.notification.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 15px 5%;
+        height: auto;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .about-cards,
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .about-cards,
+    .services-grid,
+    .steps,
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header {
+        padding: 15px 5%;
+    }
+
+    .dashboard-brand p {
+        display: none;
+    }
+
+    .dashboard-container {
+        padding: 45px 20px;
+    }
+
+    .dashboard-welcome h1 {
+        font-size: 25px;
+    }
+
+    .cta-section h2 {
+        font-size: 25px;
+    }
+}
+
+/* =====================================
+   BORROWER MANAGEMENT DASHBOARD
+===================================== */
+
+.borrower-dashboard {
+    max-width: 950px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.borrower-operation-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    min-height: 215px;
+    padding: 27px;
+    background: white;
+    border: 1px solid #DCE9DE;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(23,77,53,0.05);
+    transition: 0.3s ease;
+}
+
+.borrower-operation-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--secondary);
+    box-shadow: 0 12px 25px rgba(23,77,53,0.12);
+    background: #F8FBF7;
+}
+
+.borrower-card-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #F8EECF;
+    border-radius: 13px;
+    font-size: 27px;
+    margin-bottom: 19px;
+}
+
+.borrower-card-title {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 9px;
+}
+
+.borrower-card-description {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.borrower-card-link {
+    margin-top: auto;
+    color: var(--secondary);
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.borrower-return {
+    grid-column: 1 / -1;
+    justify-self: start;
+    margin-top: 8px;
+}
+
+/* BORROWER DASHBOARD RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .borrower-dashboard {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .borrower-operation-card {
+        min-height: 190px;
+    }
+}
+
+/* =====================================
+   BORROWER MANAGEMENT DESIGN
+===================================== */
+
+.borrower-dashboard {
+    display: block;
+    max-width: 1050px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.borrower-overview {
+    width: 100%;
+    animation: fadeIn 0.4s ease;
+}
+
+/* WELCOME BANNER */
+
+.borrower-welcome {
+    background: linear-gradient(120deg, #174D35, #287A4B);
+    color: white;
+    padding: 35px 40px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 8px 22px rgba(23,77,53,0.13);
+}
+
+.borrower-eyebrow {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    color: #F2CF69;
+}
+
+.borrower-welcome h2 {
+    font-size: 30px;
+    margin: 12px 0;
+}
+
+.borrower-welcome p {
+    max-width: 560px;
+    line-height: 1.7;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.borrower-welcome-icon {
+    width: 90px;
+    height: 90px;
+    min-width: 90px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    color: #F2CF69;
+    display: grid;
+    place-items: center;
+    font-size: 43px;
+}
+
+/* SUMMARY CARDS */
+
+.borrower-statistics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 28px 0 40px;
+}
+
+.borrower-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: white;
+    padding: 23px;
+    border-radius: 14px;
+    border: 1px solid #DCE9DE;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.borrower-stat-card > span {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #F8EECF;
+    color: #B68A22;
+    font-size: 23px;
+}
+
+.borrower-stat-card h3 {
+    color: var(--primary);
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+
+.borrower-stat-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* OPERATIONS HEADING */
+
+.borrower-section-heading {
+    margin-bottom: 20px;
+}
+
+.borrower-section-heading h3 {
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 7px;
+}
+
+.borrower-section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* OPERATION CARDS */
+
+.borrower-operation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.borrower-operation-card {
+    min-height: 205px;
+    padding: 23px;
+    text-align: left;
+    background: white;
+    border: 1px solid #DCE9DE;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: 0.3s ease;
+}
+
+.borrower-operation-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 25px rgba(23,77,53,0.10);
+    background: #F8FBF7;
+}
+
+.borrower-operation-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #F8EECF;
+    color: #B68A22;
+    border-radius: 12px;
+    font-size: 24px;
+    margin-bottom: 17px;
+}
+
+.borrower-operation-card h4 {
+    color: var(--primary);
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.borrower-operation-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+    margin-bottom: 17px;
+}
+
+.borrower-operation-link {
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: auto;
+}
+
+/* =====================================
+   BORROWER REGISTRATION FORM
+===================================== */
+
+.borrower-form-container {
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid #DCE9DE;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    animation: fadeIn 0.4s ease;
+}
+
+.borrower-form-container h2 {
+    color: var(--primary);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.borrower-form-container > p {
+    color: var(--muted);
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.borrower-form-container form {
+    display: flex;
+    flex-direction: column;
+}
+
+.borrower-form-container label {
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.borrower-form-container input {
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 22px;
+    border: 1px solid #D0E2D3;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #F8FBF7;
+}
+
+.borrower-form-container input:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(40,122,75,0.10);
+}
+
+.borrower-form-container .primary-button {
+    margin-top: 5px;
+    padding: 14px;
+}
+
+.borrower-form-container .primary-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.borrower-form-container > .back-button {
+    margin-top: 18px;
+}
+
+/* RESPONSIVE BORROWER DESIGN */
+
+@media (max-width: 900px) {
+
+    .borrower-operation-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .borrower-statistics {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .borrower-welcome {
+        padding: 25px;
+    }
+
+    .borrower-welcome h2 {
+        font-size: 23px;
+    }
+
+    .borrower-welcome-icon {
+        display: none;
+    }
+
+    .borrower-operation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .borrower-form-container {
+        padding: 23px;
+    }
+}
+
+/* =====================================
+   MIDDLE INITIAL
+===================================== */
+
+.middle-initial-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.middle-initial-group > input {
+    flex: 1;
+}
+
+.middle-initial-group .na-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.na-option input {
+    width: auto;
+    margin: 0;
+    accent-color: var(--secondary);
+}
+
+/* =====================================
+   FORM ERROR MESSAGE
+===================================== */
+
+.borrower-error {
+    color: #c62828;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+
+/* =====================================
+   PAGE-TO-PAGE TRANSITIONS
+===================================== */
+
+/* Smooth entrance animation */
+.screen-fade-in {
+    animation: screenEnter 0.45s ease both;
+}
+
+/* Smooth exit animation */
+.screen-fade-out {
+    animation: screenExit 0.25s ease both;
+}
+
+/* Page entering */
+@keyframes screenEnter {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Page leaving */
+@keyframes screenExit {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateY(-12px);
+    }
+}
+
+/* Prevent hidden screens from appearing */
+.screen.hidden {
+    display: none !important;
+}
+
+/* Smooth module content appearance */
+.module-menu {
+    animation: screenEnter 0.4s ease both;
+}
+
+/* Smooth dashboard appearance */
+#dashboardScreen {
+    animation: screenEnter 0.45s ease both;
+}
+
+/* Smooth landing page appearance */
+#landingScreen {
+    animation: screenEnter 0.45s ease both;
+}
+
+/* Respect reduced motion settings */
+@media (prefers-reduced-motion: reduce) {
+    .screen-fade-in,
+    .screen-fade-out,
+    #landingScreen,
+    #dashboardScreen,
+    .module-menu {
+        animation: none !important;
+    }
+}
+
+
+/* =====================================
+   SINTALEND - COMPLETE DESIGN UPGRADE
+   GREEN • WHITE • GOLD
+===================================== */
+
+:root {
+    --primary: #164B38;
+    --secondary: #287A4B;
+    --accent: #E5B83F;
+    --light: #F5F8F3;
+    --dark: #183629;
+    --muted: #66756A;
+    --gold-light: #FFF5D9;
+    --border: #DCE9DE;
+}
+
+/* GENERAL PAGE BACKGROUND */
+
+body {
+    background: #F5F8F3;
+}
+
+/* BUTTONS */
+
+button,
+.primary-button,
+.nav-button,
+.home-button,
+.back-button {
+    border-radius: 10px;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    filter: brightness(1.06);
+}
+
+.primary-button,
+.nav-button {
+    background: linear-gradient(135deg, #164B38, #287A4B);
+    box-shadow: 0 5px 14px rgba(22,75,56,0.13);
+}
+
+.primary-button:hover,
+.nav-button:hover {
+    background: #287A4B;
+    box-shadow: 0 8px 18px rgba(22,75,56,0.2);
+}
+
+/* NAVIGATION */
+
+.navbar {
+    border-bottom: 1px solid #E7EEE7;
+    box-shadow: 0 4px 18px rgba(22,75,56,0.06);
+}
+
+.navbar nav a:hover {
+    color: #B68A22;
+}
+
+/* LANDING PAGE */
+
+.hero {
+    background:
+        radial-gradient(circle at 85% 20%, #F8EECF 0, transparent 28%),
+        linear-gradient(120deg, #F5F8F3, #EAF3EC);
+}
+
+.hero h1 {
+    color: #164B38;
+    font-weight: 850;
+    letter-spacing: -1.5px;
+}
+
+.hero-image img {
+    filter: drop-shadow(0 15px 22px rgba(22,75,56,0.12));
+    transition: transform 0.4s ease;
+}
+
+.hero-image img:hover {
+    transform: translateY(-6px);
+}
+
+/* SECTION HEADINGS */
+
+.section-heading h2,
+.dashboard-welcome h1,
+.submenu-heading h2 {
+    color: #164B38;
+    font-weight: 800;
+}
+
+/* DASHBOARD HEADER */
+
+.dashboard-header {
+    border-bottom: 1px solid #E7EEE7;
+}
+
+.dashboard-container {
+    padding-top: 55px;
+}
+
+/* MODULE CARDS */
+
+.module-card {
+    border: 1px solid #E1EAE1;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(22,75,56,0.05);
+}
+
+.module-card:hover {
+    border-color: #E5B83F;
+    box-shadow: 0 12px 28px rgba(22,75,56,0.12);
+}
+
+.module-icon {
+    background: #FFF5D9;
+    width: 60px;
+    height: 60px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+}
+
+/* SUBMENU OPTIONS */
+
+.submenu-option {
+    border-radius: 13px;
+    padding: 21px 25px;
+    box-shadow: 0 3px 12px rgba(22,75,56,0.035);
+}
+
+.submenu-option:hover {
+    background: #F0F7F0;
+    border-color: #287A4B;
+}
+
+/* ALL MODULE FORMS AND CONTENT */
+
+.module-content,
+.borrower-form-container {
+    background: #FFFFFF;
+    border: 1px solid #E1EAE1;
+    border-radius: 18px;
+    padding: 32px;
+    box-shadow: 0 7px 25px rgba(22,75,56,0.06);
+    max-width: 850px;
+    width: 100%;
+    margin: 25px auto;
+    animation: fadeIn 0.4s ease;
+}
+
+.module-content h2,
+.borrower-form-container h2 {
+    color: #164B38;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.module-content p,
+.borrower-form-container p {
+    color: #66756A;
+    line-height: 1.7;
+}
+
+/* INPUTS AND SELECTS */
+
+.module-content input,
+.module-content select,
+.module-content textarea,
+.borrower-form-container input {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #D0E2D3;
+    border-radius: 10px;
+    background: #F8FBF7;
+    color: #183629;
+    font-size: 14px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.module-content input:focus,
+.module-content select:focus,
+.module-content textarea:focus,
+.borrower-form-container input:focus {
+    border-color: #287A4B;
+    background: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(40,122,75,0.10);
+}
+
+/* FORM LABELS */
+
+.module-content label,
+.borrower-form-container label {
+    display: block;
+    color: #183629;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+/* MODULE BUTTONS */
+
+.module-content button {
+    padding: 12px 20px;
+    margin-top: 12px;
+    background: #164B38;
+    color: white;
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+.module-content button:hover {
+    background: #287A4B;
+    transform: translateY(-2px);
+}
+
+/* TABLE DESIGN */
+
+.module-content table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.module-content th {
+    background: #164B38;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+.module-content td {
+    padding: 13px 14px;
+    border-bottom: 1px solid #E7EEE7;
+    color: #183629;
+}
+
+.module-content tr:nth-child(even) {
+    background: #F5F8F3;
+}
+
+/* HISTORY AND REPORT CARDS */
+
+.history-card,
+.module-content .history-card {
+    background: #F8FBF7;
+    border: 1px solid #DCE9DE;
+    border-left: 5px solid #E5B83F;
+    border-radius: 13px;
+    padding: 22px;
+    margin: 18px 0;
+}
+
+.history-card h3 {
+    color: #164B38;
+    margin-bottom: 12px;
+}
+
+/* NOTIFICATIONS */
+
+.notification {
+    background: #164B38;
+    border-left: 5px solid #E5B83F;
+    border-radius: 12px;
+}
+
+/* FOOTER */
+
+footer,
+.dashboard-footer {
+    background: #164B38;
+    color: #FFFFFF;
+}
+
+footer p {
+    color: #D8E9DE;
+}
+
+/* RESPONSIVE MODULE DESIGN */
+
+@media (max-width: 700px) {
+    .module-content,
+    .borrower-form-container {
+        padding: 22px;
+        margin: 18px auto;
+    }
+
+    .module-content table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+
+/* =====================================
+   SINTALEND - SHARED MODULE DESIGN
+===================================== */
+
+/* MODULE CONTENT CONTAINER */
+
+.module-content,
+.borrower-form-container {
+    max-width: 900px;
+    width: 100%;
+    margin: 25px auto;
+    padding: 35px;
+    background: #FFFFFF;
+    border: 1px solid #DCE9DE;
+    border-radius: 18px;
+    box-shadow: 0 7px 25px rgba(22,75,56,0.06);
+    animation: fadeIn 0.4s ease;
+}
+
+/* MODULE HEADINGS */
+
+.module-content h2 {
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.module-content > p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+/* FORM GROUPS */
+
+.module-content .form-group {
+    margin: 20px 0;
+}
+
+/* INPUTS */
+
+.module-content input,
+.module-content select,
+.module-content textarea {
+    width: 100%;
+    padding: 14px 15px;
+    margin: 8px 0 18px;
+    border: 1px solid #D0E2D3;
+    border-radius: 10px;
+    background: #F8FBF7;
+    color: var(--dark);
+    font-size: 14px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.module-content input:focus,
+.module-content select:focus,
+.module-content textarea:focus {
+    border-color: var(--secondary);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(40,122,75,0.10);
+}
+
+/* LABELS */
+
+.module-content label {
+    display: block;
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+/* MODULE BUTTONS */
+
+.module-content button {
+    padding: 12px 20px;
+    margin: 8px 8px 8px 0;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+}
+
+.module-content button:hover {
+    background: var(--secondary);
+    transform: translateY(-2px);
+}
+
+/* TABLES */
+
+.module-content table,
+.borrower-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    margin: 22px 0;
+}
+
+.module-content th,
+.borrower-table th {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 13px;
+}
+
+.module-content td,
+.borrower-table td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #E7EEE7;
+    color: var(--dark);
+    font-size: 13px;
+}
+
+.module-content tr:nth-child(even),
+.borrower-table tr:nth-child(even) {
+    background: #F5F8F3;
+}
+
+/* RESULT SECTIONS */
+
+#loanPreview,
+#loanSearchResult,
+#loanSummaryResult,
+#paymentResult,
+#paymentHistoryResult,
+#loanBalanceResult,
+#weeklyMonitoringResult,
+#overdueResult,
+#classificationResult,
+#delinquencyResult,
+#fileStatusResult,
+#backupResult,
+#missingFilesResult,
+#eligibilityResult,
+#borrowerLoanHistoryResult {
+    margin-top: 25px;
+    color: var(--dark);
+    line-height: 1.8;
+}
+
+/* RESULT HEADINGS */
+
+.module-content h3,
+.module-content h4 {
+    color: var(--primary);
+    margin: 18px 0 12px;
+}
+
+/* SUMMARY AND HISTORY CARDS */
+
+.loan-summary-card,
+.loan-summary,
+.history-card {
+    background: #F8FBF7;
+    border: 1px solid #DCE9DE;
+    border-left: 5px solid var(--accent);
+    border-radius: 13px;
+    padding: 23px;
+    margin: 20px 0;
+}
+
+.loan-summary-card p,
+.loan-summary p,
+.history-card p {
+    margin: 8px 0;
+}
+
+/* DIVIDERS */
+
+.module-content hr {
+    border: none;
+    border-top: 1px solid #DCE9DE;
+    margin: 20px 0;
+}
+
+/* MOBILE TABLE SCROLLING */
+
+@media (max-width: 700px) {
+    .module-content,
+    .borrower-form-container {
+        padding: 22px;
+    }
+
+    .module-content table,
+    .borrower-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+
+/* =====================================
+   MODULE SCREEN HEADING
+===================================== */
+
+.module-screen-heading {
+    margin-bottom: 30px;
+}
+
+.module-screen-heading > span {
+    display: block;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.module-screen-heading h2 {
+    color: var(--primary);
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.module-screen-heading p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   LOAN DETAILS TABLE
+===================================== */
+
+.loan-details-container {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+.loan-details-container h3 {
+    color: var(--primary);
+    font-size: 21px;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.loan-details-subtitle {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.loan-details-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.loan-details-table th,
+.loan-details-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+.loan-details-table th {
+    width: 40%;
+    background: var(--light);
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.loan-details-table td {
+    color: var(--dark);
+    font-weight: 500;
+}
+
+.loan-details-table tr:last-child th,
+.loan-details-table tr:last-child td {
+    border-bottom: none;
+}
+
+.loan-status {
+    display: inline-block;
+    padding: 6px 13px;
+    background: var(--gold-light);
+    color: var(--primary);
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   LOAN SUMMARY DESIGN
+===================================== */
+
+.loan-summary-card {
+    margin-top: 30px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.loan-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.loan-summary-header h3 {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.loan-summary-info {
+    padding: 18px;
+    margin-bottom: 25px;
+    background: var(--light);
+    border-radius: 12px;
+    line-height: 2;
+}
+
+.loan-summary-card h4 {
+    margin: 25px 0 14px;
+    color: var(--primary);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.loan-summary-card .loan-details-table {
+    margin-bottom: 25px;
+}
+
+.loan-summary-total {
+    margin-top: 25px;
+    padding: 22px;
+    text-align: center;
+    background: var(--gold-light);
+    border: 1px solid var(--accent);
+    border-radius: 14px;
+}
+
+.loan-summary-total span {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.loan-summary-total h2 {
+    margin-top: 10px;
+    color: var(--primary);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+
+/* =====================================
+   RECORD PAYMENT DESIGN
+===================================== */
+
+.payment-form-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 25px;
+    max-width: 750px;
+}
+
+.payment-form-card .form-group {
+    margin-bottom: 22px;
+}
+
+.payment-form-card label {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.payment-form-card input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--light);
+    color: var(--dark);
+    font-size: 15px;
+}
+
+.payment-form-card input:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(40, 122, 75, 0.12);
+}
+
+.payment-form-card button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+/* PAYMENT SUCCESS */
+
+.payment-success-card {
+    margin-top: 25px;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: center;
+}
+
+.payment-success-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background: #E2F3E7;
+    color: #237A43;
+    border-radius: 50%;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.payment-success-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.payment-success-card > p {
+    color: var(--muted);
+}
+
+.payment-confirmation-details {
+    margin-top: 22px;
+    padding: 18px;
+    background: var(--light);
+    border-radius: 12px;
+    text-align: left;
+    line-height: 2;
+}
+
+/* PAYMENT ERROR */
+
+.payment-error-card {
+    margin-top: 20px;
+    padding: 20px;
+    background: #FFF0F0;
+    border: 1px solid #E8BABA;
+    border-radius: 12px;
+    color: #A52A2A;
+}
+
+/* Hide the main dashboard menu when a module is open */
+#mainMenu.hidden {
+    display: none !important;
+}
+
+/* Hide the module screen when returning to dashboard */
+#moduleMenu.hidden {
+    display: none !important;
+}
+
+/* SPACE BETWEEN BACK BUTTON AND MODULE HEADER */
+
+.module-menu .back-button {
+    margin-bottom: 10px;
+}
+
+.borrower-overview {
+    margin-top: 0;
+}

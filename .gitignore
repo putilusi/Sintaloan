@@ -1,0 +1,12 @@
+*.csv
+backups/
+*.exe
+*.o
+*.obj
+.vscode/
+backend/libraries/asio/asio_OLD/
+.env
+.env.*
+!.env.example
+*.key
+*.pem
