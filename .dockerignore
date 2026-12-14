@@ -1,0 +1,14 @@
+
+.git
+.gitignore
+.vscode/
+build/
+backups/
+*.csv
+*.exe
+*.o
+*.obj
+.env
+.env.*
+*.key
+*.pem
